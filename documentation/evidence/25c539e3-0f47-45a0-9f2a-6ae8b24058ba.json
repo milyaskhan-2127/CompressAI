@@ -1,0 +1,1635 @@
+{
+  "session": {
+    "id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+    "created_at": "2026-12-14T11:00:11.213259+00:00",
+    "status": "SUCCEEDED",
+    "source": "live_nvidia",
+    "objective": {
+      "goal": "max_quality",
+      "target_bytes": 77216,
+      "minimum_ssim": 0.94,
+      "output_format": "AUTO",
+      "preserve_resolution": true,
+      "preserve_transparency": true,
+      "method": "input_output",
+      "episodic_memory": false,
+      "budget": {
+        "max_attempts": 5,
+        "max_llm_calls": 12,
+        "max_tools": 40,
+        "timeout_seconds": 180
+      }
+    },
+    "result": {
+      "candidate": {
+        "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+        "strategy": {
+          "format": "WEBP",
+          "quality": 85,
+          "lossless": false,
+          "scale_percent": 100,
+          "effort": 4,
+          "progressive": true
+        },
+        "profile": {
+          "format": "WEBP",
+          "bytes": 21144,
+          "width": 451,
+          "height": 300
+        },
+        "metrics": {
+          "bytes": 21144,
+          "ssim": 0.9640316275547683,
+          "psnr": 37.9964458212897,
+          "psnr_infinite": false,
+          "format": "WEBP",
+          "alpha_preserved": true,
+          "width": 451,
+          "height": 300,
+          "retention": 1.0,
+          "reduction_pct": 94.79724409448819,
+          "ratio": 19.220582671206962,
+          "checks": {
+            "minimum_ssim": true,
+            "target_size": true,
+            "smaller_than_original": true,
+            "resolution": true,
+            "transparency": true,
+            "format": true
+          },
+          "failed_constraints": [],
+          "valid": true,
+          "safe": true
+        },
+        "iteration": 1
+      },
+      "reason": "single_strategy_evaluated",
+      "error": null,
+      "status": "SUCCEEDED",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "source": "live_nvidia",
+      "correct": true,
+      "duration_ms": 2136.21,
+      "local_ms": 344.43,
+      "provider_ms": 1414.27,
+      "reasoning_steps": 1,
+      "llm_calls": 1,
+      "tool_calls": 6,
+      "attempt_count": 1,
+      "candidate_count": 1,
+      "branch_count": 0,
+      "reflection_count": 0,
+      "adaptation_count": 0,
+      "prompt_tokens": 652,
+      "completion_tokens": 59,
+      "total_tokens": 711
+    },
+    "evaluation_id": null,
+    "images": [
+      {
+        "id": "de275361-00e4-4276-ade6-3782c29f1c0f",
+        "role": "original",
+        "profile": {
+          "name": "demo-photo.png",
+          "format": "PNG",
+          "bytes": 406400,
+          "width": 451,
+          "height": 300,
+          "color_mode": "RGB",
+          "transparent": false,
+          "sha256": "53eaaa7c84b98c4a0ee809a7e21d603d5cda010174856396ce73e2eb66dc3b3f"
+        }
+      },
+      {
+        "id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+        "role": "candidate",
+        "profile": {
+          "format": "WEBP",
+          "bytes": 21144,
+          "width": 451,
+          "height": 300
+        }
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "7a7e1841-baf2-4c1f-ae4e-5bf93e2a9e52",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 1,
+      "timestamp": "2026-12-14T11:00:11.226892+00:00",
+      "type": "SESSION_CREATED",
+      "agent_id": null,
+      "iteration": null,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "New optimization session",
+      "payload": {}
+    },
+    {
+      "id": "90eede58-c9e0-4a44-8fac-25cc4512b0a2",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 2,
+      "timestamp": "2026-12-14T11:00:11.282007+00:00",
+      "type": "IMAGE_UPLOADED",
+      "agent_id": null,
+      "iteration": null,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Stored verified original.",
+      "payload": {
+        "image_id": "de275361-00e4-4276-ade6-3782c29f1c0f",
+        "profile": {
+          "name": "demo-photo.png",
+          "format": "PNG",
+          "bytes": 406400,
+          "width": 451,
+          "height": 300,
+          "color_mode": "RGB",
+          "transparent": false,
+          "sha256": "53eaaa7c84b98c4a0ee809a7e21d603d5cda010174856396ce73e2eb66dc3b3f"
+        }
+      }
+    },
+    {
+      "id": "291553be-e79f-4ab4-8565-e7ce9dd74847",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 3,
+      "timestamp": "2026-12-14T11:00:11.302511+00:00",
+      "type": "OBJECTIVE_SAVED",
+      "agent_id": null,
+      "iteration": null,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Saved optimization objective.",
+      "payload": {
+        "goal": "max_quality",
+        "target_bytes": 77216,
+        "minimum_ssim": 0.94,
+        "output_format": "AUTO",
+        "preserve_resolution": true,
+        "preserve_transparency": true,
+        "method": "input_output",
+        "episodic_memory": false,
+        "budget": {
+          "max_attempts": 5,
+          "max_llm_calls": 12,
+          "max_tools": 40,
+          "timeout_seconds": 180
+        }
+      }
+    },
+    {
+      "id": "122439b8-e34b-41e5-89b7-7edfb39b3756",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 4,
+      "timestamp": "2026-12-14T11:00:11.327704+00:00",
+      "type": "SESSION_QUEUED",
+      "agent_id": null,
+      "iteration": null,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Waiting for execution.",
+      "payload": {}
+    },
+    {
+      "id": "12ea6126-8772-4fb5-af68-9b36e3c4dbb1",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 5,
+      "timestamp": "2026-12-14T11:00:11.339295+00:00",
+      "type": "SESSION_STARTED",
+      "agent_id": null,
+      "iteration": 0,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Optimization started.",
+      "payload": {
+        "objective": {
+          "goal": "max_quality",
+          "target_bytes": 77216,
+          "minimum_ssim": 0.94,
+          "output_format": "AUTO",
+          "preserve_resolution": true,
+          "preserve_transparency": true,
+          "method": "input_output",
+          "episodic_memory": false,
+          "budget": {
+            "max_attempts": 5,
+            "max_llm_calls": 12,
+            "max_tools": 40,
+            "timeout_seconds": 180
+          }
+        },
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b"
+      }
+    },
+    {
+      "id": "94a7b0cb-1e2a-428f-be90-03bfa9efc922",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 6,
+      "timestamp": "2026-12-14T11:00:11.349296+00:00",
+      "type": "AGENT_STATUS",
+      "agent_id": "reflection",
+      "iteration": 0,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Reflection is inactive in this method.",
+      "payload": {
+        "status": "inactive"
+      }
+    },
+    {
+      "id": "52f6b080-99e3-4308-bb86-4e46ea7ff61c",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 7,
+      "timestamp": "2026-12-14T11:00:11.357317+00:00",
+      "type": "AGENT_STATUS",
+      "agent_id": "analysis",
+      "iteration": 0,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Analyzing the uploaded image",
+      "payload": {
+        "status": "active"
+      }
+    },
+    {
+      "id": "8e31d3cf-be61-4578-a3b0-1547ed1e6e2a",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 8,
+      "timestamp": "2026-12-14T11:00:11.365577+00:00",
+      "type": "TOOL_STARTED",
+      "agent_id": "analysis",
+      "iteration": 0,
+      "correlation_id": "f9af7172-49a8-468a-b0a1-f5361745e9a7",
+      "source": "live_nvidia",
+      "summary": "Running inspect image",
+      "payload": {
+        "tool_id": "f9af7172-49a8-468a-b0a1-f5361745e9a7",
+        "tool": "inspect_image",
+        "inputs": {
+          "image_id": "de275361-00e4-4276-ade6-3782c29f1c0f"
+        }
+      }
+    },
+    {
+      "id": "8ad36e2a-ef35-4e59-8f3f-9810b7a4a2c9",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 9,
+      "timestamp": "2026-12-14T11:00:11.384795+00:00",
+      "type": "TOOL_COMPLETED",
+      "agent_id": "analysis",
+      "iteration": 0,
+      "correlation_id": "f9af7172-49a8-468a-b0a1-f5361745e9a7",
+      "source": "live_nvidia",
+      "summary": "Completed inspect image",
+      "payload": {
+        "tool_id": "f9af7172-49a8-468a-b0a1-f5361745e9a7",
+        "tool": "inspect_image",
+        "inputs": {
+          "image_id": "de275361-00e4-4276-ade6-3782c29f1c0f"
+        },
+        "output": {
+          "name": "demo-photo.png",
+          "format": "PNG",
+          "bytes": 406400,
+          "width": 451,
+          "height": 300,
+          "color_mode": "RGB",
+          "transparent": false,
+          "sha256": "53eaaa7c84b98c4a0ee809a7e21d603d5cda010174856396ce73e2eb66dc3b3f"
+        },
+        "duration_ms": 18.59
+      }
+    },
+    {
+      "id": "641a6644-f07d-4824-8bc5-eac6bdecab15",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 10,
+      "timestamp": "2026-12-14T11:00:11.396730+00:00",
+      "type": "TOOL_STARTED",
+      "agent_id": "analysis",
+      "iteration": 0,
+      "correlation_id": "5e457b73-e3f3-4534-8c0d-df16392e2550",
+      "source": "live_nvidia",
+      "summary": "Running analyze complexity",
+      "payload": {
+        "tool_id": "5e457b73-e3f3-4534-8c0d-df16392e2550",
+        "tool": "analyze_complexity",
+        "inputs": {
+          "image_id": "de275361-00e4-4276-ade6-3782c29f1c0f"
+        }
+      }
+    },
+    {
+      "id": "2ff18dbc-0173-4779-b8c7-c2ab074adc4a",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 11,
+      "timestamp": "2026-12-14T11:00:11.419663+00:00",
+      "type": "TOOL_COMPLETED",
+      "agent_id": "analysis",
+      "iteration": 0,
+      "correlation_id": "5e457b73-e3f3-4534-8c0d-df16392e2550",
+      "source": "live_nvidia",
+      "summary": "Completed analyze complexity",
+      "payload": {
+        "tool_id": "5e457b73-e3f3-4534-8c0d-df16392e2550",
+        "tool": "analyze_complexity",
+        "inputs": {
+          "image_id": "de275361-00e4-4276-ade6-3782c29f1c0f"
+        },
+        "output": {
+          "category": "photo or detailed illustration",
+          "entropy": 6.9957,
+          "edge_density": 0.1261
+        },
+        "duration_ms": 23.0
+      }
+    },
+    {
+      "id": "6344478d-9b35-4426-a5f0-c7a3735f2a43",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 12,
+      "timestamp": "2026-12-14T11:00:11.429754+00:00",
+      "type": "SHARED_STATE_UPDATED",
+      "agent_id": "analysis",
+      "iteration": 0,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Recorded verified image observations.",
+      "payload": {
+        "revision": 1,
+        "diff": {
+          "profile": {
+            "previous": null,
+            "value": {
+              "name": "demo-photo.png",
+              "format": "PNG",
+              "bytes": 406400,
+              "width": 451,
+              "height": 300,
+              "color_mode": "RGB",
+              "transparent": false,
+              "sha256": "53eaaa7c84b98c4a0ee809a7e21d603d5cda010174856396ce73e2eb66dc3b3f",
+              "category": "photo or detailed illustration",
+              "entropy": 6.9957,
+              "edge_density": 0.1261
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "8dd016d5-76e1-416d-b237-4762ec581fbc",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 13,
+      "timestamp": "2026-12-14T11:00:11.440696+00:00",
+      "type": "OBSERVATION",
+      "agent_id": "analysis",
+      "iteration": 0,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Image metadata and complexity measured.",
+      "payload": {
+        "name": "demo-photo.png",
+        "format": "PNG",
+        "bytes": 406400,
+        "width": 451,
+        "height": 300,
+        "color_mode": "RGB",
+        "transparent": false,
+        "sha256": "53eaaa7c84b98c4a0ee809a7e21d603d5cda010174856396ce73e2eb66dc3b3f",
+        "category": "photo or detailed illustration",
+        "entropy": 6.9957,
+        "edge_density": 0.1261
+      }
+    },
+    {
+      "id": "550d47c8-d298-4dbd-84ad-f64a6851c315",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 14,
+      "timestamp": "2026-12-14T11:00:11.449420+00:00",
+      "type": "MEMORY_SKIPPED",
+      "agent_id": "analysis",
+      "iteration": 0,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Episodic retrieval is disabled for this run.",
+      "payload": {}
+    },
+    {
+      "id": "4911338f-51d8-44ac-88ef-7f52fa423a76",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 15,
+      "timestamp": "2026-12-14T11:00:11.461096+00:00",
+      "type": "MESSAGE_SENT",
+      "agent_id": "analysis",
+      "iteration": 0,
+      "correlation_id": "d83da106-a324-4ee5-a96a-5f147a0e8092",
+      "source": "live_nvidia",
+      "summary": "Image profile is ready for strategy selection.",
+      "payload": {
+        "message_id": "d83da106-a324-4ee5-a96a-5f147a0e8092",
+        "sender": "analysis",
+        "receiver": "optimization",
+        "message_type": "observation",
+        "data": {
+          "profile": {
+            "name": "demo-photo.png",
+            "format": "PNG",
+            "bytes": 406400,
+            "width": 451,
+            "height": 300,
+            "color_mode": "RGB",
+            "transparent": false,
+            "sha256": "53eaaa7c84b98c4a0ee809a7e21d603d5cda010174856396ce73e2eb66dc3b3f",
+            "category": "photo or detailed illustration",
+            "entropy": 6.9957,
+            "edge_density": 0.1261
+          },
+          "experience_ids": []
+        },
+        "delivery_status": "queued",
+        "correlation_id": "d83da106-a324-4ee5-a96a-5f147a0e8092"
+      }
+    },
+    {
+      "id": "659a6689-1c1e-4820-8d6d-c5206bb3fd50",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 16,
+      "timestamp": "2026-12-14T11:00:11.470766+00:00",
+      "type": "AGENT_STATUS",
+      "agent_id": "analysis",
+      "iteration": 0,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Image analysis complete",
+      "payload": {
+        "status": "done"
+      }
+    },
+    {
+      "id": "0c530371-4f33-4e18-b318-a5274f47ad6f",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 17,
+      "timestamp": "2026-12-14T11:00:11.478829+00:00",
+      "type": "MESSAGE_RECEIVED",
+      "agent_id": "optimization",
+      "iteration": 0,
+      "correlation_id": "d83da106-a324-4ee5-a96a-5f147a0e8092",
+      "source": "live_nvidia",
+      "summary": "Image profile is ready for strategy selection.",
+      "payload": {
+        "message_id": "d83da106-a324-4ee5-a96a-5f147a0e8092",
+        "sender": "analysis",
+        "receiver": "optimization",
+        "message_type": "observation",
+        "data": {
+          "profile": {
+            "name": "demo-photo.png",
+            "format": "PNG",
+            "bytes": 406400,
+            "width": 451,
+            "height": 300,
+            "color_mode": "RGB",
+            "transparent": false,
+            "sha256": "53eaaa7c84b98c4a0ee809a7e21d603d5cda010174856396ce73e2eb66dc3b3f",
+            "category": "photo or detailed illustration",
+            "entropy": 6.9957,
+            "edge_density": 0.1261
+          },
+          "experience_ids": []
+        },
+        "delivery_status": "processed",
+        "correlation_id": "d83da106-a324-4ee5-a96a-5f147a0e8092"
+      }
+    },
+    {
+      "id": "feb3c3e1-df21-4f44-8ba4-937a7c8b3928",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 18,
+      "timestamp": "2026-12-14T11:00:11.488931+00:00",
+      "type": "MEMORY_CREATED",
+      "agent_id": "optimization",
+      "iteration": 0,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Opened session-scoped strategy memory.",
+      "payload": {
+        "scope": "current_session",
+        "strategy_count": 0
+      }
+    },
+    {
+      "id": "5b10ce6b-df60-4a3d-82d2-e63c5e8a5734",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 19,
+      "timestamp": "2026-12-14T11:00:11.499674+00:00",
+      "type": "AGENT_STATUS",
+      "agent_id": "optimization",
+      "iteration": 0,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Selecting a compression strategy",
+      "payload": {
+        "status": "active"
+      }
+    },
+    {
+      "id": "8da6c127-ed7a-4e60-9427-ce67725a3e25",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 20,
+      "timestamp": "2026-12-14T11:00:11.510495+00:00",
+      "type": "TOOL_STARTED",
+      "agent_id": "optimization",
+      "iteration": 0,
+      "correlation_id": "9d34ae31-20a0-4254-acaf-9baf73f14087",
+      "source": "live_nvidia",
+      "summary": "Requesting plan strategy",
+      "payload": {
+        "tool_id": "9d34ae31-20a0-4254-acaf-9baf73f14087",
+        "tool": "plan_strategy",
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "inputs": {
+          "task": "Select one direct compression strategy. Return only the strategy fields.",
+          "evidence": {
+            "image": {
+              "format": "PNG",
+              "bytes": 406400,
+              "width": 451,
+              "height": 300,
+              "color_mode": "RGB",
+              "transparent": false,
+              "category": "photo or detailed illustration",
+              "entropy": 6.9957,
+              "edge_density": 0.1261
+            },
+            "objective": {
+              "goal": "max_quality",
+              "target_bytes": 77216,
+              "minimum_ssim": 0.94,
+              "output_format": "AUTO",
+              "preserve_resolution": true,
+              "preserve_transparency": true,
+              "method": "input_output",
+              "episodic_memory": false,
+              "budget": {
+                "max_attempts": 5,
+                "max_llm_calls": 12,
+                "max_tools": 40,
+                "timeout_seconds": 180
+              }
+            }
+          },
+          "schema": "DirectPlan"
+        }
+      }
+    },
+    {
+      "id": "71123374-da9f-43ac-b6b1-d82a043add0e",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 21,
+      "timestamp": "2026-12-14T11:00:12.919019+00:00",
+      "type": "TOOL_COMPLETED",
+      "agent_id": "optimization",
+      "iteration": 0,
+      "correlation_id": "9d34ae31-20a0-4254-acaf-9baf73f14087",
+      "source": "live_nvidia",
+      "summary": "Received plan strategy",
+      "payload": {
+        "tool_id": "9d34ae31-20a0-4254-acaf-9baf73f14087",
+        "tool": "plan_strategy",
+        "output": {
+          "strategy": {
+            "format": "WEBP",
+            "quality": 85,
+            "lossless": false,
+            "scale_percent": 100,
+            "effort": 4,
+            "progressive": true
+          }
+        },
+        "usage": {
+          "request_id": "chatcmpl-6c062f20-b62f-4b23-bb7a-77968fdc3477",
+          "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "prompt_version": "image-decisions-v3",
+          "generation": {
+            "temperature": 0.45,
+            "max_tokens": 1700,
+            "stream": false,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "seed": 1493734496,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "prompt_tokens": 652,
+          "completion_tokens": 59,
+          "total_tokens": 711,
+          "duration_ms": 1359.03,
+          "normalization": []
+        },
+        "duration_ms": 1366.34
+      }
+    },
+    {
+      "id": "09a7bd20-8523-4743-a024-93fd57affa1b",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 22,
+      "timestamp": "2026-12-14T11:00:12.932747+00:00",
+      "type": "DECISION_SUMMARY",
+      "agent_id": "optimization",
+      "iteration": 0,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Selected parameters from the current evidence",
+      "payload": {
+        "strategy": {
+          "format": "WEBP",
+          "quality": 85,
+          "lossless": false,
+          "scale_percent": 100,
+          "effort": 4,
+          "progressive": true
+        },
+        "stages": [],
+        "steps": 1
+      }
+    },
+    {
+      "id": "88ab9dd6-dd2c-4c33-9fcb-116fd70f3099",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 23,
+      "timestamp": "2026-12-14T11:00:12.943738+00:00",
+      "type": "MEMORY_READ",
+      "agent_id": "optimization",
+      "iteration": 0,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Checked earlier strategy fingerprints.",
+      "payload": {
+        "fingerprint": "WEBP:100:85:0:4",
+        "known": false
+      }
+    },
+    {
+      "id": "99b531f5-6f33-45ee-aeb0-fdf94fd8f5cb",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 24,
+      "timestamp": "2026-12-14T11:00:12.955741+00:00",
+      "type": "ITERATION_STARTED",
+      "agent_id": "optimization",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Compression attempt 1",
+      "payload": {
+        "iteration": 1,
+        "maximum": 5,
+        "strategy": {
+          "format": "WEBP",
+          "quality": 85,
+          "lossless": false,
+          "scale_percent": 100,
+          "effort": 4,
+          "progressive": true
+        },
+        "remaining_llm": 11,
+        "remaining_tools": 37
+      }
+    },
+    {
+      "id": "0f2b0be6-bfba-4b1a-a044-b981dfcca92b",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 25,
+      "timestamp": "2026-12-14T11:00:12.967753+00:00",
+      "type": "MESSAGE_SENT",
+      "agent_id": "optimization",
+      "iteration": 1,
+      "correlation_id": "2585e5d6-1bd1-473a-9888-fb92e481b590",
+      "source": "live_nvidia",
+      "summary": "Execute the validated strategy.",
+      "payload": {
+        "message_id": "2585e5d6-1bd1-473a-9888-fb92e481b590",
+        "sender": "optimization",
+        "receiver": "compression",
+        "message_type": "execution_request",
+        "data": {
+          "strategy": {
+            "format": "WEBP",
+            "quality": 85,
+            "lossless": false,
+            "scale_percent": 100,
+            "effort": 4,
+            "progressive": true
+          }
+        },
+        "delivery_status": "queued",
+        "correlation_id": "2585e5d6-1bd1-473a-9888-fb92e481b590"
+      }
+    },
+    {
+      "id": "5ecc0cd6-dd44-4df7-acc2-2c0fbfa1d2bd",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 26,
+      "timestamp": "2026-12-14T11:00:12.977305+00:00",
+      "type": "MESSAGE_RECEIVED",
+      "agent_id": "compression",
+      "iteration": 1,
+      "correlation_id": "2585e5d6-1bd1-473a-9888-fb92e481b590",
+      "source": "live_nvidia",
+      "summary": "Execute the validated strategy.",
+      "payload": {
+        "message_id": "2585e5d6-1bd1-473a-9888-fb92e481b590",
+        "sender": "optimization",
+        "receiver": "compression",
+        "message_type": "execution_request",
+        "data": {
+          "strategy": {
+            "format": "WEBP",
+            "quality": 85,
+            "lossless": false,
+            "scale_percent": 100,
+            "effort": 4,
+            "progressive": true
+          }
+        },
+        "delivery_status": "processed",
+        "correlation_id": "2585e5d6-1bd1-473a-9888-fb92e481b590"
+      }
+    },
+    {
+      "id": "82ea22e6-3e3e-4e92-ace3-f5b1c8a2092c",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 27,
+      "timestamp": "2026-12-14T11:00:12.977305+00:00",
+      "type": "SHARED_STATE_READ",
+      "agent_id": "compression",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Read profile from shared memory.",
+      "payload": {
+        "field": "profile",
+        "revision": 1
+      }
+    },
+    {
+      "id": "55a0e80a-c1e4-404a-8b0a-e556048d2b70",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 28,
+      "timestamp": "2026-12-14T11:00:13.000106+00:00",
+      "type": "AGENT_STATUS",
+      "agent_id": "compression",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Encoding WEBP",
+      "payload": {
+        "status": "active"
+      }
+    },
+    {
+      "id": "23081c26-5ae4-4a74-bd9a-615d995bd186",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 29,
+      "timestamp": "2026-12-14T11:00:13.009105+00:00",
+      "type": "TOOL_STARTED",
+      "agent_id": "compression",
+      "iteration": 1,
+      "correlation_id": "49234aee-5615-4971-9f0e-9226051ff355",
+      "source": "live_nvidia",
+      "summary": "Running encode image",
+      "payload": {
+        "tool_id": "49234aee-5615-4971-9f0e-9226051ff355",
+        "tool": "encode_image",
+        "inputs": {
+          "format": "WEBP",
+          "quality": 85,
+          "lossless": false,
+          "scale_percent": 100,
+          "effort": 4,
+          "progressive": true
+        }
+      }
+    },
+    {
+      "id": "168a785d-154d-4acc-8f3b-8b53f18e72fd",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 30,
+      "timestamp": "2026-12-14T11:00:13.097822+00:00",
+      "type": "TOOL_COMPLETED",
+      "agent_id": "compression",
+      "iteration": 1,
+      "correlation_id": "49234aee-5615-4971-9f0e-9226051ff355",
+      "source": "live_nvidia",
+      "summary": "Completed encode image",
+      "payload": {
+        "tool_id": "49234aee-5615-4971-9f0e-9226051ff355",
+        "tool": "encode_image",
+        "inputs": {
+          "format": "WEBP",
+          "quality": 85,
+          "lossless": false,
+          "scale_percent": 100,
+          "effort": 4,
+          "progressive": true
+        },
+        "output": {
+          "format": "WEBP",
+          "bytes": 21144,
+          "width": 451,
+          "height": 300
+        },
+        "duration_ms": 88.76
+      }
+    },
+    {
+      "id": "4dd01e97-97a0-4b25-828d-94ada8e62b70",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 31,
+      "timestamp": "2026-12-14T11:00:13.114832+00:00",
+      "type": "MESSAGE_SENT",
+      "agent_id": "compression",
+      "iteration": 1,
+      "correlation_id": "2585e5d6-1bd1-473a-9888-fb92e481b590",
+      "source": "live_nvidia",
+      "summary": "WEBP candidate generated.",
+      "payload": {
+        "message_id": "4e2fdb35-eb8f-4d99-80f9-317012341175",
+        "sender": "compression",
+        "receiver": "quality",
+        "message_type": "candidate",
+        "data": {
+          "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+          "strategy": {
+            "format": "WEBP",
+            "quality": 85,
+            "lossless": false,
+            "scale_percent": 100,
+            "effort": 4,
+            "progressive": true
+          },
+          "profile": {
+            "format": "WEBP",
+            "bytes": 21144,
+            "width": 451,
+            "height": 300
+          }
+        },
+        "delivery_status": "queued",
+        "correlation_id": "2585e5d6-1bd1-473a-9888-fb92e481b590"
+      }
+    },
+    {
+      "id": "fea166e1-de18-4c3f-b94f-38375b38bfb5",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 32,
+      "timestamp": "2026-12-14T11:00:13.126727+00:00",
+      "type": "AGENT_STATUS",
+      "agent_id": "compression",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Candidate encoded",
+      "payload": {
+        "status": "ready"
+      }
+    },
+    {
+      "id": "da3110bf-b0ac-4f45-ab97-b5c03a6ad916",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 33,
+      "timestamp": "2026-12-14T11:00:13.135729+00:00",
+      "type": "MESSAGE_RECEIVED",
+      "agent_id": "quality",
+      "iteration": 1,
+      "correlation_id": "2585e5d6-1bd1-473a-9888-fb92e481b590",
+      "source": "live_nvidia",
+      "summary": "WEBP candidate generated.",
+      "payload": {
+        "message_id": "4e2fdb35-eb8f-4d99-80f9-317012341175",
+        "sender": "compression",
+        "receiver": "quality",
+        "message_type": "candidate",
+        "data": {
+          "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+          "strategy": {
+            "format": "WEBP",
+            "quality": 85,
+            "lossless": false,
+            "scale_percent": 100,
+            "effort": 4,
+            "progressive": true
+          },
+          "profile": {
+            "format": "WEBP",
+            "bytes": 21144,
+            "width": 451,
+            "height": 300
+          }
+        },
+        "delivery_status": "processed",
+        "correlation_id": "2585e5d6-1bd1-473a-9888-fb92e481b590"
+      }
+    },
+    {
+      "id": "03826ec2-67fc-47ae-b90e-2340a9a7dea8",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 34,
+      "timestamp": "2026-12-14T11:00:13.147424+00:00",
+      "type": "AGENT_STATUS",
+      "agent_id": "quality",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Measuring candidate quality",
+      "payload": {
+        "status": "active"
+      }
+    },
+    {
+      "id": "eda72188-81b1-4c7b-9811-3b94b019f04d",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 35,
+      "timestamp": "2026-12-14T11:00:13.156738+00:00",
+      "type": "TOOL_STARTED",
+      "agent_id": "quality",
+      "iteration": 1,
+      "correlation_id": "895123a7-65b8-4d0e-beb2-08637efbc8ee",
+      "source": "live_nvidia",
+      "summary": "Running measure quality",
+      "payload": {
+        "tool_id": "895123a7-65b8-4d0e-beb2-08637efbc8ee",
+        "tool": "measure_quality",
+        "inputs": {
+          "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf"
+        }
+      }
+    },
+    {
+      "id": "dce61e9f-39ef-47a3-a427-2113b9463346",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 36,
+      "timestamp": "2026-12-14T11:00:13.358974+00:00",
+      "type": "TOOL_COMPLETED",
+      "agent_id": "quality",
+      "iteration": 1,
+      "correlation_id": "895123a7-65b8-4d0e-beb2-08637efbc8ee",
+      "source": "live_nvidia",
+      "summary": "Completed measure quality",
+      "payload": {
+        "tool_id": "895123a7-65b8-4d0e-beb2-08637efbc8ee",
+        "tool": "measure_quality",
+        "inputs": {
+          "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf"
+        },
+        "output": {
+          "bytes": 21144,
+          "ssim": 0.9640316275547683,
+          "psnr": 37.9964458212897,
+          "psnr_infinite": false,
+          "format": "WEBP",
+          "alpha_preserved": true,
+          "width": 451,
+          "height": 300,
+          "retention": 1.0,
+          "reduction_pct": 94.79724409448819,
+          "ratio": 19.220582671206962,
+          "checks": {
+            "minimum_ssim": true,
+            "target_size": true,
+            "smaller_than_original": true,
+            "resolution": true,
+            "transparency": true,
+            "format": true
+          },
+          "failed_constraints": [],
+          "valid": true,
+          "safe": true
+        },
+        "duration_ms": 201.79
+      }
+    },
+    {
+      "id": "89d00b3c-6da0-4cff-94d5-f0119135630e",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 37,
+      "timestamp": "2026-12-14T11:00:13.368973+00:00",
+      "type": "QUALITY_MEASURED",
+      "agent_id": "quality",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Candidate passed all constraints.",
+      "payload": {
+        "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+        "strategy": {
+          "format": "WEBP",
+          "quality": 85,
+          "lossless": false,
+          "scale_percent": 100,
+          "effort": 4,
+          "progressive": true
+        },
+        "profile": {
+          "format": "WEBP",
+          "bytes": 21144,
+          "width": 451,
+          "height": 300
+        },
+        "metrics": {
+          "bytes": 21144,
+          "ssim": 0.9640316275547683,
+          "psnr": 37.9964458212897,
+          "psnr_infinite": false,
+          "format": "WEBP",
+          "alpha_preserved": true,
+          "width": 451,
+          "height": 300,
+          "retention": 1.0,
+          "reduction_pct": 94.79724409448819,
+          "ratio": 19.220582671206962,
+          "checks": {
+            "minimum_ssim": true,
+            "target_size": true,
+            "smaller_than_original": true,
+            "resolution": true,
+            "transparency": true,
+            "format": true
+          },
+          "failed_constraints": [],
+          "valid": true,
+          "safe": true
+        },
+        "iteration": 1
+      }
+    },
+    {
+      "id": "25c2dd89-5e93-46ee-bb41-621fd1d348a0",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 38,
+      "timestamp": "2026-12-14T11:00:13.379538+00:00",
+      "type": "MESSAGE_SENT",
+      "agent_id": "quality",
+      "iteration": 1,
+      "correlation_id": "2585e5d6-1bd1-473a-9888-fb92e481b590",
+      "source": "live_nvidia",
+      "summary": "Measured candidate feedback is ready.",
+      "payload": {
+        "message_id": "b5acfcdf-6a81-4b71-b6f9-f4a6eb3e0604",
+        "sender": "quality",
+        "receiver": "optimization",
+        "message_type": "quality_report",
+        "data": {
+          "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+          "strategy": {
+            "format": "WEBP",
+            "quality": 85,
+            "lossless": false,
+            "scale_percent": 100,
+            "effort": 4,
+            "progressive": true
+          },
+          "profile": {
+            "format": "WEBP",
+            "bytes": 21144,
+            "width": 451,
+            "height": 300
+          },
+          "metrics": {
+            "bytes": 21144,
+            "ssim": 0.9640316275547683,
+            "psnr": 37.9964458212897,
+            "psnr_infinite": false,
+            "format": "WEBP",
+            "alpha_preserved": true,
+            "width": 451,
+            "height": 300,
+            "retention": 1.0,
+            "reduction_pct": 94.79724409448819,
+            "ratio": 19.220582671206962,
+            "checks": {
+              "minimum_ssim": true,
+              "target_size": true,
+              "smaller_than_original": true,
+              "resolution": true,
+              "transparency": true,
+              "format": true
+            },
+            "failed_constraints": [],
+            "valid": true,
+            "safe": true
+          },
+          "iteration": 1
+        },
+        "delivery_status": "queued",
+        "correlation_id": "2585e5d6-1bd1-473a-9888-fb92e481b590"
+      }
+    },
+    {
+      "id": "d8c9db36-6f8f-4dd3-99d8-b1bcf6512abb",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 39,
+      "timestamp": "2026-12-14T11:00:13.391333+00:00",
+      "type": "AGENT_STATUS",
+      "agent_id": "quality",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Candidate measurements recorded",
+      "payload": {
+        "status": "ready"
+      }
+    },
+    {
+      "id": "2a304a92-f9cc-48de-a278-782ef29ca941",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 40,
+      "timestamp": "2026-12-14T11:00:13.399329+00:00",
+      "type": "MESSAGE_RECEIVED",
+      "agent_id": "optimization",
+      "iteration": 1,
+      "correlation_id": "2585e5d6-1bd1-473a-9888-fb92e481b590",
+      "source": "live_nvidia",
+      "summary": "Measured candidate feedback is ready.",
+      "payload": {
+        "message_id": "b5acfcdf-6a81-4b71-b6f9-f4a6eb3e0604",
+        "sender": "quality",
+        "receiver": "optimization",
+        "message_type": "quality_report",
+        "data": {
+          "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+          "strategy": {
+            "format": "WEBP",
+            "quality": 85,
+            "lossless": false,
+            "scale_percent": 100,
+            "effort": 4,
+            "progressive": true
+          },
+          "profile": {
+            "format": "WEBP",
+            "bytes": 21144,
+            "width": 451,
+            "height": 300
+          },
+          "metrics": {
+            "bytes": 21144,
+            "ssim": 0.9640316275547683,
+            "psnr": 37.9964458212897,
+            "psnr_infinite": false,
+            "format": "WEBP",
+            "alpha_preserved": true,
+            "width": 451,
+            "height": 300,
+            "retention": 1.0,
+            "reduction_pct": 94.79724409448819,
+            "ratio": 19.220582671206962,
+            "checks": {
+              "minimum_ssim": true,
+              "target_size": true,
+              "smaller_than_original": true,
+              "resolution": true,
+              "transparency": true,
+              "format": true
+            },
+            "failed_constraints": [],
+            "valid": true,
+            "safe": true
+          },
+          "iteration": 1
+        },
+        "delivery_status": "processed",
+        "correlation_id": "2585e5d6-1bd1-473a-9888-fb92e481b590"
+      }
+    },
+    {
+      "id": "67f425c1-902a-4c90-83ed-1725e3772cdc",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 41,
+      "timestamp": "2026-12-14T11:00:13.410330+00:00",
+      "type": "SHARED_STATE_UPDATED",
+      "agent_id": "optimization",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Recorded measured attempt and current candidate ranking.",
+      "payload": {
+        "revision": 2,
+        "diff": {
+          "last_result": {
+            "previous": null,
+            "value": {
+              "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+              "strategy": {
+                "format": "WEBP",
+                "quality": 85,
+                "lossless": false,
+                "scale_percent": 100,
+                "effort": 4,
+                "progressive": true
+              },
+              "profile": {
+                "format": "WEBP",
+                "bytes": 21144,
+                "width": 451,
+                "height": 300
+              },
+              "metrics": {
+                "bytes": 21144,
+                "ssim": 0.9640316275547683,
+                "psnr": 37.9964458212897,
+                "psnr_infinite": false,
+                "format": "WEBP",
+                "alpha_preserved": true,
+                "width": 451,
+                "height": 300,
+                "retention": 1.0,
+                "reduction_pct": 94.79724409448819,
+                "ratio": 19.220582671206962,
+                "checks": {
+                  "minimum_ssim": true,
+                  "target_size": true,
+                  "smaller_than_original": true,
+                  "resolution": true,
+                  "transparency": true,
+                  "format": true
+                },
+                "failed_constraints": [],
+                "valid": true,
+                "safe": true
+              },
+              "iteration": 1
+            }
+          },
+          "best_candidate": {
+            "previous": null,
+            "value": {
+              "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+              "strategy": {
+                "format": "WEBP",
+                "quality": 85,
+                "lossless": false,
+                "scale_percent": 100,
+                "effort": 4,
+                "progressive": true
+              },
+              "profile": {
+                "format": "WEBP",
+                "bytes": 21144,
+                "width": 451,
+                "height": 300
+              },
+              "metrics": {
+                "bytes": 21144,
+                "ssim": 0.9640316275547683,
+                "psnr": 37.9964458212897,
+                "psnr_infinite": false,
+                "format": "WEBP",
+                "alpha_preserved": true,
+                "width": 451,
+                "height": 300,
+                "retention": 1.0,
+                "reduction_pct": 94.79724409448819,
+                "ratio": 19.220582671206962,
+                "checks": {
+                  "minimum_ssim": true,
+                  "target_size": true,
+                  "smaller_than_original": true,
+                  "resolution": true,
+                  "transparency": true,
+                  "format": true
+                },
+                "failed_constraints": [],
+                "valid": true,
+                "safe": true
+              },
+              "iteration": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "41b4796f-010e-4e17-951e-2a4785f289b4",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 42,
+      "timestamp": "2026-12-14T11:00:13.421347+00:00",
+      "type": "MEMORY_UPDATED",
+      "agent_id": "optimization",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Added measured outcome to current-session memory.",
+      "payload": {
+        "fingerprint": "WEBP:100:85:0:4",
+        "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+        "failed_constraints": []
+      }
+    },
+    {
+      "id": "d4c13ba7-a3f2-422d-b576-7662ba411677",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 43,
+      "timestamp": "2026-12-14T11:00:13.431880+00:00",
+      "type": "ITERATION_COMPLETED",
+      "agent_id": "optimization",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Attempt 1 measured",
+      "payload": {
+        "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+        "strategy": {
+          "format": "WEBP",
+          "quality": 85,
+          "lossless": false,
+          "scale_percent": 100,
+          "effort": 4,
+          "progressive": true
+        },
+        "profile": {
+          "format": "WEBP",
+          "bytes": 21144,
+          "width": 451,
+          "height": 300
+        },
+        "metrics": {
+          "bytes": 21144,
+          "ssim": 0.9640316275547683,
+          "psnr": 37.9964458212897,
+          "psnr_infinite": false,
+          "format": "WEBP",
+          "alpha_preserved": true,
+          "width": 451,
+          "height": 300,
+          "retention": 1.0,
+          "reduction_pct": 94.79724409448819,
+          "ratio": 19.220582671206962,
+          "checks": {
+            "minimum_ssim": true,
+            "target_size": true,
+            "smaller_than_original": true,
+            "resolution": true,
+            "transparency": true,
+            "format": true
+          },
+          "failed_constraints": [],
+          "valid": true,
+          "safe": true
+        },
+        "iteration": 1
+      }
+    },
+    {
+      "id": "848d22b0-ee0f-412f-b004-d241811f87ad",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 44,
+      "timestamp": "2026-12-14T11:00:13.442579+00:00",
+      "type": "TOOL_STARTED",
+      "agent_id": "optimization",
+      "iteration": 1,
+      "correlation_id": "15bb1b1f-e712-44e1-99ec-412d50538332",
+      "source": "live_nvidia",
+      "summary": "Running rank candidates",
+      "payload": {
+        "tool_id": "15bb1b1f-e712-44e1-99ec-412d50538332",
+        "tool": "rank_candidates",
+        "inputs": {
+          "image_ids": [
+            "f19f398a-298b-4e69-a4df-0ff2cb668edf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "82027c22-a566-48e9-8876-0c00cc91dfd5",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 45,
+      "timestamp": "2026-12-14T11:00:13.453264+00:00",
+      "type": "TOOL_COMPLETED",
+      "agent_id": "optimization",
+      "iteration": 1,
+      "correlation_id": "15bb1b1f-e712-44e1-99ec-412d50538332",
+      "source": "live_nvidia",
+      "summary": "Completed rank candidates",
+      "payload": {
+        "tool_id": "15bb1b1f-e712-44e1-99ec-412d50538332",
+        "tool": "rank_candidates",
+        "inputs": {
+          "image_ids": [
+            "f19f398a-298b-4e69-a4df-0ff2cb668edf"
+          ]
+        },
+        "output": {
+          "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+          "strategy": {
+            "format": "WEBP",
+            "quality": 85,
+            "lossless": false,
+            "scale_percent": 100,
+            "effort": 4,
+            "progressive": true
+          },
+          "profile": {
+            "format": "WEBP",
+            "bytes": 21144,
+            "width": 451,
+            "height": 300
+          },
+          "metrics": {
+            "bytes": 21144,
+            "ssim": 0.9640316275547683,
+            "psnr": 37.9964458212897,
+            "psnr_infinite": false,
+            "format": "WEBP",
+            "alpha_preserved": true,
+            "width": 451,
+            "height": 300,
+            "retention": 1.0,
+            "reduction_pct": 94.79724409448819,
+            "ratio": 19.220582671206962,
+            "checks": {
+              "minimum_ssim": true,
+              "target_size": true,
+              "smaller_than_original": true,
+              "resolution": true,
+              "transparency": true,
+              "format": true
+            },
+            "failed_constraints": [],
+            "valid": true,
+            "safe": true
+          },
+          "iteration": 1
+        },
+        "duration_ms": 12.29
+      }
+    },
+    {
+      "id": "a29cb0b2-8ff2-4197-868e-8ed67bacfd14",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 46,
+      "timestamp": "2026-12-14T11:00:13.464277+00:00",
+      "type": "MEMORY_SKIPPED",
+      "agent_id": "optimization",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "This run did not qualify for a reusable memory.",
+      "payload": {
+        "source": "live_nvidia",
+        "enabled": false,
+        "status": "SUCCEEDED"
+      }
+    },
+    {
+      "id": "28fd5946-ff23-4d30-859a-a840f235dc54",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 47,
+      "timestamp": "2026-12-14T11:00:13.474813+00:00",
+      "type": "CANDIDATE_SELECTED",
+      "agent_id": "optimization",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Selected the highest-ranked eligible candidate.",
+      "payload": {
+        "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+        "strategy": {
+          "format": "WEBP",
+          "quality": 85,
+          "lossless": false,
+          "scale_percent": 100,
+          "effort": 4,
+          "progressive": true
+        },
+        "profile": {
+          "format": "WEBP",
+          "bytes": 21144,
+          "width": 451,
+          "height": 300
+        },
+        "metrics": {
+          "bytes": 21144,
+          "ssim": 0.9640316275547683,
+          "psnr": 37.9964458212897,
+          "psnr_infinite": false,
+          "format": "WEBP",
+          "alpha_preserved": true,
+          "width": 451,
+          "height": 300,
+          "retention": 1.0,
+          "reduction_pct": 94.79724409448819,
+          "ratio": 19.220582671206962,
+          "checks": {
+            "minimum_ssim": true,
+            "target_size": true,
+            "smaller_than_original": true,
+            "resolution": true,
+            "transparency": true,
+            "format": true
+          },
+          "failed_constraints": [],
+          "valid": true,
+          "safe": true
+        },
+        "iteration": 1
+      }
+    },
+    {
+      "id": "982368be-992c-4abb-b28f-8e4f228c00bb",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 48,
+      "timestamp": "2026-12-14T11:00:13.485351+00:00",
+      "type": "MEMORY_CLOSED",
+      "agent_id": "optimization",
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Closed session working memory; the audit trail remains available.",
+      "payload": {
+        "fingerprints": 1
+      }
+    },
+    {
+      "id": "b44a9ec4-573c-44be-91a8-b8b8391a3a09",
+      "session_id": "25c539e3-0f47-45a0-9f2a-6ae8b24058ba",
+      "sequence": 49,
+      "timestamp": "2026-12-14T11:00:13.495668+00:00",
+      "type": "SESSION_COMPLETED",
+      "agent_id": null,
+      "iteration": 1,
+      "correlation_id": null,
+      "source": "live_nvidia",
+      "summary": "Succeeded",
+      "payload": {
+        "candidate": {
+          "image_id": "f19f398a-298b-4e69-a4df-0ff2cb668edf",
+          "strategy": {
+            "format": "WEBP",
+            "quality": 85,
+            "lossless": false,
+            "scale_percent": 100,
+            "effort": 4,
+            "progressive": true
+          },
+          "profile": {
+            "format": "WEBP",
+            "bytes": 21144,
+            "width": 451,
+            "height": 300
+          },
+          "metrics": {
+            "bytes": 21144,
+            "ssim": 0.9640316275547683,
+            "psnr": 37.9964458212897,
+            "psnr_infinite": false,
+            "format": "WEBP",
+            "alpha_preserved": true,
+            "width": 451,
+            "height": 300,
+            "retention": 1.0,
+            "reduction_pct": 94.79724409448819,
+            "ratio": 19.220582671206962,
+            "checks": {
+              "minimum_ssim": true,
+              "target_size": true,
+              "smaller_than_original": true,
+              "resolution": true,
+              "transparency": true,
+              "format": true
+            },
+            "failed_constraints": [],
+            "valid": true,
+            "safe": true
+          },
+          "iteration": 1
+        },
+        "reason": "single_strategy_evaluated",
+        "error": null,
+        "status": "SUCCEEDED",
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "source": "live_nvidia",
+        "correct": true,
+        "duration_ms": 2136.21,
+        "local_ms": 344.43,
+        "provider_ms": 1414.27,
+        "reasoning_steps": 1,
+        "llm_calls": 1,
+        "tool_calls": 6,
+        "attempt_count": 1,
+        "candidate_count": 1,
+        "branch_count": 0,
+        "reflection_count": 0,
+        "adaptation_count": 0,
+        "prompt_tokens": 652,
+        "completion_tokens": 59,
+        "total_tokens": 711
+      }
+    }
+  ]
+}

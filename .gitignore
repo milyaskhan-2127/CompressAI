@@ -1,0 +1,13 @@
+.env
+API.txt
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+*.tsbuildinfo
+workspace/
+frontend/test-results/
+frontend/playwright-report/
